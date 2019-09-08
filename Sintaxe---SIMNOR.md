@@ -7,6 +7,11 @@ int R_a : Registrador a.
 int R_a = 0;  
  
   
+### Cometarios: Para fazer comentarios no código, basta usar a Tag '#':  
+
+# Definindo um registrador R_a  
+
+int R_a = 0;  
 
 
 ### IF:
@@ -39,6 +44,15 @@ def int func_2(int R_a, int R_b, ...){
 intruções;  
   
 return 1;
+}
+  
+  
+### def int func_3 (ref int R_a){
+instruções;  
+instruções;  
+  
+
+return R_a;
 }
   
   
