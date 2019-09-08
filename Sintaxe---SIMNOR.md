@@ -8,9 +8,9 @@ int R_a = 0;
  
   
 ### Cometarios:   
-Para fazer comentarios no código, basta usar a Tag '#':  
+Para fazer comentarios no código, basta usar a Tag '#' antes do comentario:  
 
-### # Definindo um registrador R_a  
+### #Definindo um registrador R_a  
 int R_a = 0;  
 
 
@@ -48,7 +48,7 @@ return 1;
 
 
   
-### # Passando a referência da mémoria do registrador para a função func_3  
+### #Passando a referência da mémoria do registrador para a função func_3  
 def int func_3 (ref int R_a){  
 instruções;  
 instruções;  
@@ -59,13 +59,15 @@ return R_a;
   
   
 ### Definir main() (A função main somente podem retronar int)
-O simulador execulta a partir da função main(): (Todo arquivo deve possuir uma e somente uma função main)  
+O simulador executa a partir da função main(): (Todo arquivo deve possuir uma e somente uma função main)  
 
   
 def int main(){  
 int R_b = func();  
 return R_b;  
 }
+
+
 
 
   
