@@ -9,7 +9,7 @@ int R_a = 0;
   
 ### Cometarios: Para fazer comentarios no código, basta usar a Tag '#':  
 
-# Definindo um registrador R_a  
+### # Definindo um registrador R_a  
 
 int R_a = 0;  
 
