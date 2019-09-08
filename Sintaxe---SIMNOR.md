@@ -1,44 +1,75 @@
 # Síntaxe básica.  
-  
-### Operadores 
-* Básicos  
-!=  
-== 
-* Avançados  
- !=  
- ==  
- <  
- >  
- <=  
- >=  
 
   
-### Definir registradores:
+# Definir Registradores:
 int R_a;  
+R_a = 0;  
 ou  
 int R_a = 0;  
  
   
-### Cometarios:   
+# Operadores   
+  
+### Básicos  
+ 1.!=  
+ 2.== 
+### Avançados  
+
+ 1.!=  
+ 2.==  
+ 3.<  
+ 4.>  
+ 5.<=   
+ 6.>=  
+
+
+# Operações  
+* Adição  +   
+* Subtração  -   
+* Divisão  /  (Divisão de inteiros)  
+* Multiplicação  *  
+  
+# Cometarios:   
 Para fazer comentarios no código, basta usar a Tag '#' antes do comentario:  
 
-### IF:  
+
+# Statements
+## IF:  
 if (a==b){  
 instruções;  
 instruções;  
 
 }
+
+## IF - Else:  
+if (a==b){  
+instruções;  
+instruções;
+}  
+else{  
+instruções;  
+instruções;
+
+}
   
-### WHILE  
+## WHILE  
 while(a>=b){  
 instruções;  
 instruções;  
 }
   
 
-### Definir funções:   (Funções podem retornar int ou void)
+# Funções:  
+(Funções podem retornar int ou void)
 
-def int func(){
+def func(){  
+int R_a = 0;  
+instruções;  
+instruções;  
+
+}  
+
+def int func(){  
 int R_a = 0;  
 instruções;  
 instruções;  
@@ -54,19 +85,23 @@ return 1;
 }
 
 
-  
-### #Passando a referência da mémoria do registrador para a função func_3  
+--Passando a referência da mémoria do registrador para a função func_3  
+
 def int func_3 (ref int R_a){  
 instruções;  
 instruções;  
   
 
-return R_a;
+return R_a;  
+  
 }
   
   
-### Definir main() (A função main somente podem retronar int)
-O simulador executa a partir da função main(): (Todo arquivo deve possuir uma e somente uma função main)  
+# Definir main()  
+* A função main somente podem retronar int  
+* O simulador executa a partir da função main(): Todo arquivo deve possuir uma e somente uma função main   
+* A função main não aceita parametros  
+ 
 
   
 def int main(){  
