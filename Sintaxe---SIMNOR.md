@@ -1,25 +1,32 @@
 # Síntaxe básica.  
   
+### Operadores 
+* Básicos  
+!=  
+== 
+* Avançados  
+ !=  
+ ==  
+ <  
+ >  
+ <=  
+ >=  
+
   
 ### Definir registradores:
-int R_a : Registrador a.  
-  
+int R_a;  
+ou  
 int R_a = 0;  
  
   
 ### Cometarios:   
 Para fazer comentarios no código, basta usar a Tag '#' antes do comentario:  
 
-### #Definindo um registrador R_a  
-int R_a = 0;  
-
-
-### IF:
+### IF:  
 if (a==b){  
 instruções;  
-instruções;
+instruções;  
 
-return 1;
 }
   
 ### WHILE  
