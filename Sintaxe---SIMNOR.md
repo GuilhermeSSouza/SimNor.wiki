@@ -49,7 +49,7 @@ return 1;
 
   
 ### # Passando a referência da mémoria do registrador para a função func_3  
-def int func_3 (ref int R_a){
+def int func_3 (ref int R_a){  
 instruções;  
 instruções;  
   
