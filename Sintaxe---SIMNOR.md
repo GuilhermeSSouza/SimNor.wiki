@@ -4,13 +4,53 @@
 ### Definir registradores:
 int R_a : Registrador a.  
   
+int R_a = 0;  
+ 
   
 
 
 ### IF:
-if (a==b){
-intruções;
-intruções;
+if (a==b){  
+instruções;  
+instruções;
 
-return 
+return 1;
 }
+  
+### WHILE  
+while(a>=b){  
+instruções;  
+instruções;  
+}
+  
+
+### Definir funções:  
+
+def int func(){
+int R_a = 0;  
+instruções;  
+instruções;  
+  
+return R_a;  
+}  
+  
+  
+### Definir main()
+O simulador execulta a partir da função main(): (Todo arquivo deve possuir uma e somente uma função main)  
+
+  
+def int main(){  
+int R_b = func();  
+return R_b;  
+}
+
+
+
+
+}
+
+  
+
+
+
+
