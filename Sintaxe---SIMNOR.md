@@ -7,10 +7,10 @@ int R_a : Registrador a.
 int R_a = 0;  
  
   
-### Cometarios: Para fazer comentarios no código, basta usar a Tag '#':  
+### Cometarios:   
+Para fazer comentarios no código, basta usar a Tag '#':  
 
 ### # Definindo um registrador R_a  
-
 int R_a = 0;  
 
 
@@ -45,9 +45,11 @@ intruções;
   
 return 1;
 }
+
+
   
-  
-### def int func_3 (ref int R_a){
+### # Passando a referência da mémoria do registrador para a função func_3  
+def int func_3 (ref int R_a){
 instruções;  
 instruções;  
   
