@@ -24,7 +24,7 @@ instruções;
 }
   
 
-### Definir funções:  
+### Definir funções:   (Funções podem retornar int ou void)
 
 def int func(){
 int R_a = 0;  
@@ -33,9 +33,16 @@ instruções;
   
 return R_a;  
 }  
+
+  
+def int func_2(int R_a, int R_b, ...){  
+intruções;  
+  
+return 1;
+}
   
   
-### Definir main()
+### Definir main() (A função main somente podem retronar int)
 O simulador execulta a partir da função main(): (Todo arquivo deve possuir uma e somente uma função main)  
 
   
@@ -44,10 +51,6 @@ int R_b = func();
 return R_b;  
 }
 
-
-
-
-}
 
   
 
