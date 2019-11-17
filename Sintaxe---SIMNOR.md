@@ -1,14 +1,14 @@
-# Síntaxe básica.  
+# Sintaxe básica.  
 
   
-# Definir Registradores:
-int R_a;  
-R_a = 0;  
+## Definir Registradores:
+int a;  
+a = 0;  
 ou  
-int R_a = 0;  
+int a = 0;  
  
   
-# Operadores   
+## Operadores   
   
 ### Básicos  
  1.!=  
@@ -23,25 +23,25 @@ int R_a = 0;
  6.>=  
 
 
-# Operações  
+## Operações:  
 * Adição  +   
 * Subtração  -   
 * Divisão  /  (Divisão de inteiros)  
 * Multiplicação  *  
   
-# Cometarios:   
+## Cometarios:   
 Para fazer comentarios no código, basta usar a Tag '#' antes do comentario:  
 
 
-# Statements
-## IF:  
+## Statements:
+### IF:  
 if (a==b){  
 instruções;  
 instruções;  
 
 }
 
-## IF - Else:  
+### IF - Else:  
 if (a==b){  
 instruções;  
 instruções;
@@ -52,33 +52,49 @@ instruções;
 
 }
   
-## WHILE  
+## WHILE: 
 while(a>=b){  
 instruções;  
 instruções;  
 }
+
+
+## Array:
+Não possível definir vetores dentro simulador fazendo algo parecido como (int array; int[10] array, etc)
+para usar os conceitos de array suportado por norma basta;
+
+Array[0] + 1 ou ainda Array[1] + 1, etc ;  
+ (isso irá criar o vetor dentro do simulador vetor = 2^{valor (index 0)}x 3^ valor (index 1)}x ...) isso significa que temos um vetor = [1,1,0,0] mas que o simulador entende como o valor "6"
+
+### Operações:
+Array[0] + 1; 
+Array[1] -1; (só é armazenar valores maiores ou iguais a 0, se tentar Array -10; e o index for 0, sera atribuído 0 ao index )
+Array[a] + ou - uma referência;
+
+int a = 0;  
+a = Array[]; retorna o vetor (valor dos produtos de potências pelos "index do vetor")
   
 
-# Funções:  
+## Funções:  
 (Funções podem retornar int ou void)
 
 def func(){  
-int R_a = 0;  
+int a = 0;  
 instruções;  
 instruções;  
 
 }  
 
 def int func(){  
-int R_a = 0;  
+int a = 0;  
 instruções;  
 instruções;  
   
-return R_a;  
+return a;  
 }  
 
   
-def int func_2(int R_a, int R_b, ...){  
+def int func_2(int a, int b, ...){  
 intruções;  
   
 return 1;
@@ -87,12 +103,12 @@ return 1;
 
 --Passando a referência da mémoria do registrador para a função func_3  
 
-def int func_3 (ref int R_a){  
+def int func_3 (ref int a){  
 instruções;  
 instruções;  
   
 
-return R_a;  
+return a;  
   
 }
   
@@ -105,8 +121,8 @@ return R_a;
 
   
 def int main(){  
-int R_b = func();  
-return R_b;  
+int b = func();  
+return b;  
 }
 
 
